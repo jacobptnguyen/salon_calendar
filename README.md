@@ -2,12 +2,14 @@
 
 ## [**Live demo →**](https://saloncalendar.vercel.app/)
 
+**[How it works →](https://portfolio-go2o.vercel.app/salon-calendar/how-it-works)**
+
 > **The demo doesn't save anything.** It runs on sample data in your browser,
 > with no database and no PIN, so whatever you add disappears when you
 > reload. The real salon deployment is separate: it saves every appointment
 > to a database, syncs live across devices, and is protected by a 4-digit PIN.
 
-**In real use:** a local salon uses it to book its appointments, with 125+ booked so far.
+**In real use:** a local salon uses it to book its appointments, with 300+ booked so far.
 
 ![The calendar, showing a month full of appointments](docs/images/calendar-screenshot.png)
 
